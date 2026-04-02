@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Roeya 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #ffb6c1, #ffc0cb, #ffe4e1);
+    color: white;
+    height: 100vh;
+}
+
+/* INTRO */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #ff9aa2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#intro h1 {
+    font-size: 2rem;
+}
+
+#intro button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* MAIN CENTERED */
+#main {
+    display: none;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TITLE */
+#main h1 {
+    font-size: 2.3rem;
+}
+
+/* BUTTONS */
+button {
+    padding: 15px;
+    margin: 10px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+    max-width: 90%;
+    font-size: 1.4rem;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* IMAGE */
+img {
+    width: 250px;
+    max-width: 80%;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    #main h1 {
+        font-size: 1.8rem;
+    }
+
+    .section {
+        font-size: 1.2rem;
+    }
+
+    button {
+        font-size: 15px;
+        width: 80%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+    <h1>💖 I made something for you 💖</h1>
+    <button onclick="startSite()">Open 🎁</button>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+    <h1>Happy Birthday Roeya 🎂💖</h1>
+
+    <button onclick="showSection('msg')">🎁 Gift 1</button>
+    <button onclick="showSection('flowers')">🌸 Gift 2</button>
+    <button onclick="showSection('photo')">🖼️ Gift 3</button>
+
+    <!-- MESSAGE -->
+    <div id="msg" class="section">
+        💌 Happy birthday to the prettiest girl I've ever seen 💖<br><br>
+        You're the coolest, funniest, and most amazing girl 😄<br><br>
+        I wish you the best day ever full of happiness 🎂💖
+    </div>
+
+    <!-- FLOWERS -->
+    <div id="flowers" class="section">
+        🌸🌸🌸 Flowers just for you 🌸🌸🌸<br><br>
+        You deserve all the beauty in the world 💐💖
+    </div>
+
+    <!-- PHOTO -->
+    <div id="photo" class="section">
+        🖼️ Your photos here 💖<br><br>
+        uuuuggghhhhh you're so perfect 💖
+    </div>
+</div>
+
+<script>
+function startSite() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("main").style.display = "flex";
+}
+
+function showSection(id) {
+    let sections = document.querySelectorAll(".section");
+    sections.forEach(s => s.style.display = "none");
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
